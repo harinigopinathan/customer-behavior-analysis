@@ -1,6 +1,6 @@
 # Customer Behavior Analysis
 
-An end-to-end data analysis of 3,900 retail purchases. I cleaned the data in **Python**, answered business questions with **SQL (MySQL)** and built an interactive **Power BI** dashboard to find where revenue comes from and where it can grow.
+An end-to-end analysis of 3,900 retail purchase records using Python, MySQL and Power BI to identify customer purchasing patterns, revenue drivers and business growth opportunities.
 
 ![Customer Behavior Dashboard](dashboard/dashboard-screenshot.png)
 
